@@ -4,7 +4,14 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context=".ui.ListActivity" >
+    tools:context=".ui.ListActivity">
+
+    <SearchView
+        android:id="@+id/search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:queryHint="Искать..."
+        android:iconifiedByDefault="false"/>
 
     <LinearLayout
         android:id="@+id/all"
@@ -23,7 +30,7 @@
             android:background="@color/yellow"
             android:padding="5dp"
             android:text="@string/all_confirmed"
-            android:textAlignment="center" />
+            android:textAlignment="viewEnd" />
 
         <TextView
             android:id="@+id/textRecovered"
@@ -33,7 +40,7 @@
             android:background="@color/green"
             android:padding="5dp"
             android:text="@string/all_recovered"
-            android:textAlignment="center" />
+            android:textAlignment="viewEnd" />
 
         <TextView
             android:id="@+id/textDeaths"
@@ -43,7 +50,7 @@
             android:background="@color/red"
             android:padding="5dp"
             android:text="@string/all_deaths"
-            android:textAlignment="center" />
+            android:textAlignment="viewEnd" />
     </LinearLayout>
 
     <androidx.recyclerview.widget.RecyclerView
